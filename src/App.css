@@ -1,0 +1,220 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  min-height: 100vh;
+  padding: 2rem;
+  color: #333;
+}
+
+.container {
+  max-width: 950px;
+  margin: auto;
+  background: #ffffffcc;
+  backdrop-filter: blur(10px);
+  padding: 2.5rem;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  position: relative;
+}
+
+.container h1 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 1.5rem;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+}
+
+form .form-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+form input {
+  flex: 1 1 200px;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  background: #f7f7f7;
+  transition: all 0.3s ease;
+}
+
+form input:focus {
+  border-color: #ff758c;
+  background: #fff;
+  box-shadow: 0 0 5px rgba(255, 117, 140, 0.4);
+  outline: none;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  justify-content: center;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 12px;
+  padding: 0.8rem 1.5rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+#btn-salvar {
+  background: linear-gradient(90deg, #84fab0, #8fd3f4);
+  color: #222;
+}
+
+#btn-salvar:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #8fd3f4, #84fab0);
+}
+
+#btn-apagar {
+  background: linear-gradient(90deg, #ff9a9e, #fecfef);
+  color: #222;
+}
+
+#btn-apagar:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #fecfef, #ff9a9e);
+}
+
+#filtro {
+  margin: 1rem 0;
+  padding: 0.8rem;
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  background: #f7f7f7;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+thead {
+  background: linear-gradient(90deg, #fbc2eb, #a6c1ee);
+  color: #333;
+}
+
+td, th {
+  padding: 0.9rem;
+  border: 1px solid #eee;
+  text-align: left;
+}
+
+tr:nth-child(even) {
+  background: #fafafa;
+}
+
+tr:hover {
+  background: #fff3f7;
+}
+
+.btn-editar {
+  background-color: #ffd43b;
+  color: #333;
+  border: none;
+  border-radius: 8px;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  margin-right: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.btn-editar:hover {
+  background-color: #ffe169;
+}
+
+.btn-remover {
+  background-color: #f25c54;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-remover:hover {
+  background-color: #ff6b6b;
+}
+
+#copy {
+  color: #fff;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 1rem;
+  }
+
+  .container {
+    padding: 1rem;
+    border-radius: 12px;
+  }
+
+  form .form-group {
+    flex-direction: column;
+  }
+
+  form input {
+    flex: 1 1 100%;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  table, thead, tbody, th, td, tr {
+    display: block;
+  }
+
+  thead {
+    display: none;
+  }
+
+  tr {
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 0.5rem;
+    background: #fff;
+  }
+
+  td {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem;
+    border: none;
+    border-bottom: 1px solid #eee;
+  }
+
+  td:last-child {
+    border-bottom: none;
+  }
+
+  td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    color: #555;
+  }
+}
